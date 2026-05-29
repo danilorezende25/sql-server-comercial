@@ -155,6 +155,58 @@ SUM(SUM(v.Qtde * v.ValorUnit))
 
 ---
 
+## Screenshots
+
+### Ambiente — Container SQL Server 2022 no Docker Desktop
+
+![Container Docker](./docs/screenshots/00-container-docker.png)
+
+SQL Server 2022 rodando em container com métricas de CPU e memória em tempo real durante a execução das queries.
+
+---
+
+### Query 1 — Faturamento, Resultado e Margem por Mês
+
+![Query 1](./docs/screenshots/01-faturamento-margem-mes.png)
+
+---
+
+### Query 2 — Ranking de Cidades por Faturamento (`RANK`)
+
+![Query 2](./docs/screenshots/02-ranking-cidades.png)
+
+---
+
+### Query 3 — Variação YoY com `LAG()`
+
+![Query 3](./docs/screenshots/03-yoy-lag.png)
+
+---
+
+### Query 4 — Participação por Vendedor (`CTE + RANK`)
+
+![Query 4](./docs/screenshots/04-participacao-vendedores.png)
+
+---
+
+### Query 5 — Faturamento por Categoria e Subcategoria
+
+![Query 5](./docs/screenshots/05-categoria-subcategoria.png)
+
+---
+
+### Query 6 — Acumulado YTD (Running Total)
+
+![Query 6](./docs/screenshots/06-ytd-running-total.png)
+
+---
+
+### Query 7 — View KPIs Executivos
+
+![Query 7](./docs/screenshots/07-view-kpis-executivos.png)
+
+---
+
 ## Estrutura do Repositório
 
 ```
